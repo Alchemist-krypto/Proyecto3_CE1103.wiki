@@ -10,4 +10,5 @@
 **# ALGORITMOS DESARROLLADOS:**
 Algoritmo de dikjstra: El algoritmo de dikjstra es un algoritmo sumamente eficiente que se utiliza para encontrar el camino mas corto entre un nodo A y un nodo B de un grafo, por lo tanto es un algoritmo muy utilizado en aplicaciones que usen GPS. A raiz de esto, se decidió utilizar este algoritmo para la logica de encontrar los caminos mas cortos.
 
-**# INSERTION SORT:** ### El insertion sort es un algoritmo de ordenamiento que no es muy eficiente en comparación a otros. Sin embargo es muy facil de implementar y en listas pequeñas es muy util, por lo tanto se utilizó para el ordenamiento de la lista de los 5 mejores conductores.
+**# INSERTION SORT:** 
+### El insertion sort es un algoritmo de ordenamiento que no es muy eficiente en comparación a otros. Sin embargo es muy facil de implementar y en listas pequeñas es muy util, por lo tanto se utilizó para el ordenamiento de la lista de los 5 mejores conductores.
